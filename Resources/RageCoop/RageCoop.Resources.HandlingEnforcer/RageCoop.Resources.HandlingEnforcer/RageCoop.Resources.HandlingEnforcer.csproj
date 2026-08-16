@@ -1,20 +1,20 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
+<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFramework>net6.0</TargetFramework>
+    <TargetFramework>net7.0</TargetFramework>
 	  <OutDir>..\..\..\..\..\RageCoop-V\bin\Debug\Server\Resources\Server\RageCoop.Resources.HandlingEnforcer</OutDir>
 	  <ProduceReferenceAssembly>False</ProduceReferenceAssembly>
   </PropertyGroup>
 
   <ItemGroup>
     <Reference Include="RageCoop.Core">
-      <HintPath>..\..\..\..\RageCoop.Core.dll</HintPath>
+      <HintPath>..\..\..\..\..\RAGECOOP-V\bin\Release\Core\RageCoop.Core.dll</HintPath>
     </Reference>
     <Reference Include="RageCoop.Server">
-      <HintPath>..\..\..\..\RageCoop.Server.dll</HintPath>
+      <HintPath>..\..\..\..\..\RAGECOOP-V\bin\Release\Server\RageCoop.Server.dll</HintPath>
     </Reference>
     <Reference Include="ScriptHookVDotNet3">
-      <HintPath>..\..\..\..\ScriptHookVDotNet3.dll</HintPath>
+      <HintPath>..\..\..\..\..\RAGECOOP-V\bin\Release\Client\Scripts\ScriptHookVDotNet3.dll</HintPath>
     </Reference>
   </ItemGroup>
 
